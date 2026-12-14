@@ -461,46 +461,28 @@ var DURATION = 60; // 1セッション = 60びょう
 
 /* ---- レベル設定 ---- */
 var LEVELS = [
-  { id:1, badge:"レベル1", name:"とってもかんたん", emoji:"😊", color:"linear-gradient(180deg,#6fd0ff,#1f8ad6)",
+  { id:1, badge:"レベル1", name:"かんたん", emoji:"😊", color:"linear-gradient(180deg,#6fd0ff,#1f8ad6)",
     bpm:50, clear:60, speedLabel:"ゆっくり", mood:"のんびり",
     bgm:{ tempo:104, leadType:"triangle", bassType:"square",
       lead:[{n:"E5",d:1},{n:"G5",d:1},{n:"C6",d:2},{n:"G5",d:1},{n:"E5",d:1},{n:"D5",d:2},
             {n:"C5",d:1},{n:"E5",d:1},{n:"G5",d:2},{n:"A5",d:1},{n:"G5",d:1},{n:"E5",d:2}],
       bass:[{n:"C3",d:2},{n:"C3",d:2},{n:"G2",d:2},{n:"G2",d:2},{n:"F2",d:2},{n:"F2",d:2},{n:"G2",d:2},{n:"G2",d:2}] } },
 
-  { id:2, badge:"レベル2", name:"かんたん", emoji:"🎈", color:"linear-gradient(180deg,#8be05a,#3f8a1f)",
+  { id:2, badge:"レベル2", name:"ふつう", emoji:"🎈", color:"linear-gradient(180deg,#8be05a,#3f8a1f)",
     bpm:40, clear:70, speedLabel:"とても ゆっくり", mood:"たのしい",
     bgm:{ tempo:122, leadType:"square", bassType:"square",
       lead:[{n:"G5",d:.5},{n:"E5",d:.5},{n:"G5",d:.5},{n:"A5",d:.5},{n:"G5",d:1},{n:"E5",d:1},
             {n:"F5",d:.5},{n:"D5",d:.5},{n:"F5",d:.5},{n:"G5",d:.5},{n:"E5",d:1},{n:"C5",d:1}],
       bass:[{n:"C3",d:1},{n:"G2",d:1},{n:"A2",d:1},{n:"G2",d:1},{n:"F2",d:1},{n:"C3",d:1},{n:"G2",d:1},{n:"G2",d:1}] } },
 
-  { id:3, badge:"レベル3", name:"ふつう（もくひょう）", emoji:"⭐", color:"linear-gradient(180deg,#ffd34d,#e89400)",
+  { id:3, badge:"レベル3", name:"むずかしい", emoji:"⭐", color:"linear-gradient(180deg,#ffd34d,#e89400)",
     bpm:30, clear:80, speedLabel:"すごく ゆっくり", mood:"ワクワク",
     bgm:{ tempo:132, leadType:"square", bassType:"square",
       lead:[{n:"C5",d:.5},{n:"E5",d:.5},{n:"G5",d:.5},{n:"C6",d:.5},{n:"G5",d:.5},{n:"E5",d:.5},
             {n:"F5",d:.5},{n:"A5",d:.5},{n:"C6",d:.5},{n:"A5",d:.5},{n:"G5",d:.5},{n:"E5",d:.5},
             {n:"D5",d:.5},{n:"G5",d:.5},{n:"B5",d:.5},{n:"D6",d:.5},{n:"B5",d:.5},{n:"G5",d:.5},
             {n:"C5",d:.5},{n:"E5",d:.5},{n:"G5",d:.5},{n:"E5",d:.5},{n:"C5",d:1}],
-      bass:[{n:"C3",d:.5},{n:"C3",d:.5},{n:"F2",d:.5},{n:"F2",d:.5},{n:"G2",d:.5},{n:"G2",d:.5},{n:"C3",d:.5},{n:"G2",d:.5}] } },
-
-  { id:4, badge:"レベル4", name:"むずかしい", emoji:"🔥", color:"linear-gradient(180deg,#ff8a4d,#d23b1f)",
-    bpm:20, clear:80, speedLabel:"ちょう ゆっくり", mood:"きんちょう",
-    bgm:{ tempo:118, leadType:"square", bassType:"square",
-      lead:[{n:"A4",d:1},{n:"C5",d:1},{n:"E5",d:1},{n:"A5",d:1},{n:"G5",d:.5},{n:"F5",d:.5},{n:"E5",d:1},
-            {n:"A4",d:1},{n:"B4",d:1},{n:"C5",d:2},{n:"E5",d:2}],
-      bass:[{n:"A2",d:1},{n:"A2",d:1},{n:"F2",d:1},{n:"F2",d:1},{n:"G2",d:1},{n:"G2",d:1},{n:"E2",d:1},{n:"E2",d:1}] } },
-
-  { id:5, badge:"レベル5", name:"ゲキムズ", emoji:"💀", color:"linear-gradient(180deg,#a05bff,#5b1fb0)",
-    bpm:10, clear:90, speedLabel:"ゲキおそ（1ぷんで 10ぽ）", mood:"スリリング",
-    note:"おんがくは はやいけど、メトロノームの ゆっくりを まもってね！",
-    bgm:{ tempo:170, leadType:"square", bassType:"sawtooth",
-      lead:[{n:"A5",d:.25},{n:"A5",d:.25},{n:"E5",d:.25},{n:"A5",d:.25},{n:"C6",d:.25},{n:"A5",d:.25},{n:"E5",d:.25},{n:"A5",d:.25},
-            {n:"G5",d:.25},{n:"G5",d:.25},{n:"D5",d:.25},{n:"G5",d:.25},{n:"B5",d:.25},{n:"G5",d:.25},{n:"D5",d:.25},{n:"G5",d:.25},
-            {n:"F5",d:.25},{n:"F5",d:.25},{n:"C5",d:.25},{n:"F5",d:.25},{n:"A5",d:.25},{n:"F5",d:.25},{n:"C5",d:.25},{n:"F5",d:.25},
-            {n:"E5",d:.25},{n:"E5",d:.25},{n:"G#5",d:.25},{n:"B5",d:.25},{n:"E6",d:.25},{n:"B5",d:.25},{n:"G#5",d:.25},{n:"E5",d:.25}],
-      bass:[{n:"A2",d:.5},{n:"A2",d:.5},{n:"A2",d:.5},{n:"A2",d:.5},{n:"G2",d:.5},{n:"G2",d:.5},{n:"G2",d:.5},{n:"G2",d:.5},
-            {n:"F2",d:.5},{n:"F2",d:.5},{n:"F2",d:.5},{n:"F2",d:.5},{n:"E2",d:.5},{n:"E2",d:.5},{n:"E2",d:.5},{n:"E2",d:.5}] } }
+      bass:[{n:"C3",d:.5},{n:"C3",d:.5},{n:"F2",d:.5},{n:"F2",d:.5},{n:"G2",d:.5},{n:"G2",d:.5},{n:"C3",d:.5},{n:"G2",d:.5}] } }
 ];
 
 /* ---- レベルごとの 世界観テーマ ---- */
